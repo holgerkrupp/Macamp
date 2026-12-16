@@ -2,6 +2,10 @@
 
 Macamp is a native macOS music player that pairs a modern SwiftUI library with a detachable, transparent AppKit player inspired by classic Winamp. It plays Apple Music through MusicKit and local MP3 files through AVFoundation. A built-in demo provider keeps the interface and tests usable without an Apple Music account.
 
+<img width="883" height="509" alt="Screenshot 2026-12-16 at 08 23 15" src="https://github.com/user-attachments/assets/468a526e-bf7c-4ae3-9e4a-bcbda7a6da38" />
+<img width="510" height="274" alt="Screenshot 2026-12-16 at 08 23 23" src="https://github.com/user-attachments/assets/f601b8a9-b06e-48d4-8bbb-41ca28521e85" />
+
+
 ## Current milestone
 
 - User-triggered Apple Music authorization and subscription/playability check
