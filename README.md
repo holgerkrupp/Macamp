@@ -4,8 +4,9 @@ Macamp brings the look and feel of Winamp to the Mac. Use the full library windo
 
 **[Download Macamp](https://github.com/holgerkrupp/Macamp/releases/latest)** · Requires macOS 15 or later
 
-<img width="883" height="509" alt="Screenshot 2026-12-16 at 08 23 15" src="https://github.com/user-attachments/assets/468a526e-bf7c-4ae3-9e4a-bcbda7a6da38" />
-<img width="510" height="274" alt="Screenshot 2026-12-16 at 08 23 23" src="https://github.com/user-attachments/assets/f601b8a9-b06e-48d4-8bbb-41ca28521e85" />
+<img width="812" height="505" alt="Screenshot 2026-12-16 at 12 59 49" src="https://github.com/user-attachments/assets/4b461b75-9dd9-4b72-b0be-0eee0423a067" />
+
+<img width="491" height="247" alt="Screenshot 2026-12-16 at 12 59 31" src="https://github.com/user-attachments/assets/61c1b1bb-04dd-4655-b992-0432e3f1d1d7" />
 
 ## What you can do
 
